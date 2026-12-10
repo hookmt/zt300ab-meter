@@ -1,0 +1,7 @@
+# Review before eventual publication
+
+Status: development; publication is not authorized.
+
+An independent source review examined the BLE disconnect path, permissions, recording, alarms, protocol output, privacy and instructions. Corrections include clearing stale readings, keeping Stop available after disconnect, resetting alarms when the measurement function changes, using the Android permission mode matching the manifest, recording OL in CSV flags, bounding chart history and excluding generated plugin paths from Git.
+
+The review inspected text sources for obvious secrets and private addresses; this is not a substitute for checking the exact Git index and binary release assets immediately before publication. No AG review, battery-restriction test or independent export verification on Android has yet been performed. The user reports a first Windows test on the physical meter: automatic connection, 4.171 V on a 18650 cell and a current reading of 12.27 matched a second meter; the chart updated live. Other functions, long recordings, screen-lock behavior and Android remain untested. The Android foreground service does not own the BLE engine: OS destruction of the activity or Flutter engine can interrupt recording. Test reliability under screen lock, reconnection, background restrictions, data storage failure, all supported modes and both target systems before any v1.0 claim. Verify third-party licences and use an appropriate non-debug Android signing method before release.
