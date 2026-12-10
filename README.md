@@ -1,6 +1,8 @@
 # ZT-300AB Meter
 
-![ZT-300AB Meter preview](images/preview.jpg)
+| Windows | Android |
+|---|---|
+| ![ZT-300AB Meter Windows](images/preview-windows.jpg) | ![ZT-300AB Meter Android](images/preview-android.jpg) |
 
 ## English
 
